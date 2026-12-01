@@ -1,0 +1,36 @@
+{
+  "name": "MyCare – Tibbiy yordam va hamshira xizmati",
+  "short_name": "MyCare",
+  "description": "Toshkentda 24/7 tibbiy yordam: uyga shifokor chaqirish, hamshira va enaga xizmatlari.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "lang": "uz",
+  "categories": ["medical", "health", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-512-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Shifokor chaqirish",
+      "short_name": "Shifokor",
+      "description": "Uyga shifokor chaqirish",
+      "url": "/doctors",
+      "icons": [{ "src": "/icons/icon-512-512.svg", "sizes": "512x512" }]
+    },
+    {
+      "name": "Hamshira xizmati",
+      "short_name": "Hamshira",
+      "description": "Uyga hamshira chaqirish",
+      "url": "/nurses",
+      "icons": [{ "src": "/icons/icon-512-512.svg", "sizes": "512x512" }]
+    }
+  ]
+}

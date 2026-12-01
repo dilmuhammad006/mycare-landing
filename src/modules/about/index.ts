@@ -1,0 +1,7 @@
+export { AboutAdvantages } from './AboutAdvantages'
+export { AboutCompare } from './AboutCompare'
+export { AboutFeatures } from './AboutFeatures'
+export { AboutHero } from './AboutHero'
+export { AboutJoin } from './AboutJoin'
+export { AboutQuote } from './AboutQuote'
+export { AboutServices } from './AboutServices'

@@ -1,0 +1,749 @@
+{
+  "Brand": "MyCare",
+  "title": "MyCare - Arzon va qulay tibbiy yordam hamda enagalik xizmati!",
+  "description": "Endi klinikalarda navbat kutish, shifokorni uzoqdan qidirish yoki uyda hamshiraga yoki enagaga muhtoj bo'lib qolish muammo emas.",
+  "intro": {
+    "health": "Sizning\nsog’lig’ingiz",
+    "responsibility": "Bizning\nma’suliyatimiz",
+    "label": "Tibbiy ilova",
+    "edition": "(WDX® — 05)",
+    "tagline": "Visual thinker",
+    "mobileService": "Tibbiy\nxizmat",
+    "mobileTrust": "Ishonchli\nhamroh."
+  },
+  "hero": {
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "lead1": "<b>Mycare</b> ilovasi orqali endi",
+    "lead2": "uyga hamshira, enaga, bolalar",
+    "lead3": "massaj mutaxassislarini chaqirish",
+    "lead4": "<b>2 daqiqada</b>, Hoziroq MyCare ilovasini",
+    "lead5": "<i>yuklab oling</i>",
+    "qrAlt": "MyCare ilovasini yuklab olish uchun QR kod"
+  },
+  "partners": {
+    "title": "Hamkorlarimiz",
+    "items": {
+      "nurse": "Hamshira",
+      "doctor": "Shifokor",
+      "nanny": "Enaga",
+      "massage": "Massajchi",
+      "laboratory": "Laboratoriya",
+      "clinic": "Klinika",
+      "pharmacy": "Dorixona"
+    }
+  },
+  "stats": {
+    "title": "MyCare raqamlarda",
+    "items": {
+      "nurses": {
+        "label": "Malakali hamshiralar",
+        "description": "Tajribali va malakali hamshiralar kerakli tibbiy xizmatni bemorning o‘z uyida ko‘rsatishga tayyor."
+      },
+      "orders": {
+        "label": "Buyurtmalar",
+        "description": "MyCare orqali foydalanuvchilar minglab tibbiy xizmatlarni tez va qulay tarzda buyurtma qilgan."
+      },
+      "clinics": {
+        "label": "Klinikalar",
+        "description": "Turli yo‘nalishdagi klinikalarni bir platformada toping va kerakli mutaxassis qabuliga oldindan yoziling."
+      },
+      "users": {
+        "label": "Foydalanuvchilar",
+        "description": "Minglab foydalanuvchilar MyCare orqali kerakli tibbiy xizmatlarni topadi va ulardan qulay foydalanadi."
+      },
+      "daily": {
+        "label": "Kunlik foydalanuvchilar",
+        "description": "Har kuni mingdan ortiq foydalanuvchi MyCare orqali sog‘liq xizmatlaridan foydalanadi."
+      }
+    }
+  },
+  "navigation": {
+    "blog": "Blog",
+    "home": "Bosh sahifa",
+    "about": "Biz haqimizda",
+    "services": "Xizmatlar",
+    "faq": "FAQ",
+    "pharmacy": "Dorixona",
+    "clinic": "Klinika",
+    "more": "Qo‘shimcha menu",
+    "laboratory": "Laboratoriya",
+    "contact": "Aloqa",
+    "reviews": "Fikrlar",
+    "download": "Yuklab olish",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "language": "Tilni tanlash"
+  },
+  "about": {
+    "eyebrow": "MyCare haqida",
+    "statement": "MyCare tibbiy va parvarish xizmatlarini bir platformada birlashtirib, kerakli yordamni topish va undan foydalanishni osonlashtiradi."
+  },
+  "benefits": {
+    "eyebrow": "MyCare afzalliklari",
+    "title": "Kerakli tibbiy yordamni topish <brand>MyCare</brand> bilan oson.",
+    "app": {
+      "title": "MyCare mobil ilovasi",
+      "description": "Mutaxassis chaqiring, shifokor yoki klinika qabuliga yoziling hamda kerakli tibbiy xizmatlardan bir ilova orqali foydalaning.",
+      "imageAlt": "Qo‘lda ushlangan telefonda MyCare ilovasi"
+    },
+    "home": {
+      "title": "Uyda tibbiy xizmatlar",
+      "description": "Hamshira, shifokor, enaga va bolalar massaj mutaxassisini ehtiyojingizga qarab tanlang.",
+      "chips": {
+        "nurse": "Uyda hamshira",
+        "nanny": "Enaga",
+        "massage": "Bolalar massaji",
+        "doctor": "Shifokor konsultatsiyasi",
+        "medical": "Uyda tibbiy xizmat",
+        "online": "Online maslahat",
+        "care": "Uyda parvarish xizmati"
+      }
+    },
+    "track": {
+      "title": "Mutaxassisni kuzatish",
+      "description": "Buyurtma holatini ilovada ko‘ring va mutaxassis bilan bog‘laning.",
+      "cta": "Hamshira chaqirish",
+      "steps": {
+        "choose": "Xizmat tanlash",
+        "address": "Manzil va vaqtni kiritish",
+        "confirm": "Mutaxassis tasdiqlashini kutish",
+        "treatment": "Uyda muolajani olish",
+        "finish": "Xizmat yakuni",
+        "rate": "Baholash"
+      }
+    },
+    "banner": {
+      "title": "Toshkentda uyga hamshira chaqirish — MyCare",
+      "cta": "Yuklab olish"
+    },
+    "consult": {
+      "title": "Onlayn shifokor konsultatsiyasi",
+      "description": "MyCare orqali shifokor bilan masofadan maslahatlashib, kerakli tavsiyalarni uydan chiqmasdan oling.",
+      "doctor": "Abdusamad Malikov",
+      "tags": ["Kardiolog", "Aritmolog"],
+      "patients": "123 bemor",
+      "reviews": "126 sharh",
+      "statusTitle": "Buyurtma holati",
+      "status": {
+        "created": "Buyurtma yaratildi",
+        "waiting": "Shifokor javobi kutilmoqda",
+        "waitingNote": "Jarayonda",
+        "done": "Yakunlandi"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "Buyurtma qanday beriladi?",
+    "title": "Kerakli tibbiy xizmat — uyingizda!",
+    "description": "Hamshira, enaga, bolalar massaji yoki shifokor xizmatidan foydalaning. Klinikaga yoziling, laboratoriya va dorixona xizmatlarini MyCare orqali toping.",
+    "steps": {
+      "step1": {
+        "title": "Kerakli xizmatni tanlang!",
+        "description": "MyCare’dagi tibbiy va parvarish xizmatlari orasidan o‘zingizga mosini tanlang"
+      },
+      "step2": {
+        "title": "Manzil va vaqtni belgilang",
+        "description": "Manzilingizni kiriting va sizga qulay vaqtni tanlang."
+      },
+      "step3": {
+        "title": "Malakali hamshiradan uyda yordam oling",
+        "description": "Tajribali hamshirani uyingiz atrofidan topamiz."
+      },
+      "step4": {
+        "title": "Qisqa vaqtda hamshira uyingizda",
+        "description": "MyCare mutaxassisi belgilangan vaqtda uyingizga kelib, xizmatni ko‘rsatadi."
+      },
+      "step5": {
+        "title": "Natijani baholang",
+        "description": "Xizmat yakunida mutaxassis ishini baholang va keyingi buyurtmalarni boshqaring."
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Nega MyCare?",
+    "title": "Sog‘lig‘ingiz uchun kerakli xizmatlar — bir ilovada",
+    "smart": {
+      "title": "Sog‘liq uchun aqlli yechim",
+      "description": "MyCare — tibbiy xizmatlarni tez, qulay va ishonchli tarzda olish imkonini beruvchi raqamli platforma."
+    },
+    "always": {
+      "eyebrow": "Hamshira doimo birga!",
+      "title": "24/7\nxizmat",
+      "imageAlt": "Yugurib borayotgan hamshira"
+    },
+    "ai": {
+      "title": "MyCare AI",
+      "description": "Buyurtma bo‘yicha savollaringizga bir zumda MyCare AI orqali javob toping"
+    }
+  },
+  "serviceList": {
+    "title": "Xizmatlarimiz",
+    "order": "Buyurtma berish",
+    "items": {
+      "nurse": {
+        "title": "Uyda hamshira xizmati",
+        "description": "Ukol, tomchi, perevyazka va boshqa muolajalarni malakali hamshira uyingizda bajaradi."
+      },
+      "doctor": {
+        "title": "Shifokor konsultatsiyasi",
+        "description": "Tajribali shifokorlar bilan onlayn yoki uyda maslahatlashing."
+      },
+      "clinic": {
+        "title": "Klinikaga qabulga yozilish",
+        "description": "Kerakli mutaxassisni tanlang va navbatsiz, qulay vaqtga yoziling."
+      },
+      "nanny": {
+        "title": "Enaga xizmati",
+        "description": "Bolalar va keksalar uchun ishonchli, tekshirilgan enagalar."
+      },
+      "massage": {
+        "title": "Bolalar massaji",
+        "description": "Malakali massajchilar farzandingiz uchun uyda massaj seanslarini o‘tkazadi."
+      },
+      "laboratory": {
+        "title": "Laboratoriya xizmatlari",
+        "description": "Tahlillarni uyda topshiring, natijalarni ilovada oling."
+      },
+      "pharmacy": {
+        "title": "Dorixona xizmatlari",
+        "description": "Kerakli dorilarni toping va narxlarni solishtiring."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "Ko‘p so‘raladigan savollar",
+    "title": "Savollaringiz bormi?\nJavoblar shu yerda!",
+    "description": "MyCare xizmatlari va ulardan foydalanish bo‘yicha eng ko‘p beriladigan savollarga javob toping!",
+    "support": {
+      "title": "Javob topilmadimi?",
+      "description": "MyCare qo‘llab-quvvatlash xizmatiga murojaat qiling.",
+      "cta": "Biz bilan bog‘lanish"
+    },
+    "questions": [
+      {
+        "question": "MyCare orqali qanday xizmatlarni buyurtma qilish mumkin?",
+        "answer": "MyCare orqali uyga hamshira, enaga, bolalar hamshirasi va bolalar massaji mutaxassisini chaqirish, shuningdek shifokor va klinika qabuliga yozilish, laboratoriya hamda dorixona xizmatlaridan foydalanish mumkin.\n\nHamshira xizmatlari doirasida mushak orasiga, tomir ichiga va teri ostiga inyeksiya qilish, tomchi muolajasi, kateter qo‘yish, yaralarni bog‘lash, qon bosimi va qand miqdorini o‘lchash, elektroforez, darsonval kabi muolajalarni tanlash mumkin. Bolalar uchun ham alohida hamshiralik xizmatlari mavjud."
+      },
+      {
+        "question": "Uyga hamshira chaqirish qanday ishlaydi?",
+        "answer": "MyCare orqali uyga hamshira chaqirish uchun avvalo manzilingizni kiriting yoki xaritadan belgilang. So‘ng “Hamshira chaqirish” bo‘limiga o‘tib, kerakli hamshiralik xizmatini tanlang. Zarur bo‘lsa, bir buyurtmada bir nechta xizmatni belgilashingiz va mutaxassis jinsini tanlashingiz mumkin. Tanlangan xizmatlar va umumiy narxni tekshirgach, “Chaqirish” tugmasi orqali buyurtmani tasdiqlang. Buyurtma qabul qilingandan so‘ng sizga mutaxassis biriktiriladi va hamshira ko‘rsatilgan manzilga borib, tanlangan xizmatni amalga oshiradi."
+      },
+      {
+        "question": "Mutaxassislarning hujjatlari va malakasi tekshiriladimi?",
+        "answer": "Ha. MyCare’dagi barcha mutaxassislar tegishli oliy ma’lumotga, amaliy ish tajribasiga va zarur sertifikatlarga ega. Ular platformada faoliyat boshlashdan oldin hujjatlari tekshiriladi hamda suhbatdan o‘tkaziladi."
+      },
+      {
+        "question": "MyCare mutaxassislari O‘zbekistonning qaysi hududlarida ishlaydi?",
+        "answer": "Hozirda MyCare mutaxassislari <b>Toshkent shahri va Farg‘ona viloyatida</b> faoliyat yuritmoqda. Yaqin oylarda xizmatlarimizni bosqichma-bosqich kengaytirib, <b>O‘zbekistonning barcha hududlarida</b> ish boshlashni rejalashtirganmiz."
+      },
+      {
+        "question": "Bir buyurtmada bir nechta xizmatni tanlash mumkinmi?",
+        "answer": "Ha. MyCare orqali bitta buyurtma ichida bir nechta kerakli xizmatni tanlash mumkin. Masalan, bir vaqtning o‘zida bir nechta hamshiralik muolajasini belgilab, ularni bitta buyurtma sifatida rasmiylashtirishingiz mumkin. Tanlangan barcha xizmatlar buyurtmada jamlanadi va umumiy narx avtomatik tarzda hisoblab chiqiladi."
+      },
+      {
+        "question": "Xizmat narxi qanday hisoblanadi?",
+        "answer": "MyCare’da tanlangan xizmatlar narxi ilovada avtomatik tarzda hisoblanadi. Yakuniy narxga mutaxassisning yo‘l haqi ham qo‘shiladi: yo‘l haqi har 1 km uchun <b>6 000 so‘m</b>dan hisoblanadi. Bunda yo‘l haqi <b>36 000 so‘mdan oshmaydi</b>. Buyurtmani tasdiqlashdan oldin xizmatlar va umumiy to‘lov miqdorini ilovada ko‘rishingiz mumkin."
+      },
+      {
+        "question": "Xizmatdan norozi bo‘lsam, qayerga murojaat qilaman?",
+        "answer": "Agar xizmat bo‘yicha savol, muammo yoki e’tirozingiz bo‘lsa, MyCare ilovasi ichidagi <b>qo‘llab-quvvatlash xizmatiga</b> murojaat qilishingiz mumkin. Murojaatingiz ko‘rib chiqiladi va masalani hal qilish bo‘yicha sizga kerakli yordam ko‘rsatiladi."
+      }
+    ]
+  },
+  "highlights": {
+    "featured": {
+      "brand": "MyCare",
+      "title": "Bir ilovada barcha xizmatlar",
+      "text": "MyCare orqali xizmat turini tanlash, vaqt belgilash va mutaxassis holatini kuzatish mumkin.",
+      "name": "Qulay buyurtma",
+      "role": "MyCare ilovasi"
+    },
+    "items": [
+      {
+        "text": "Uyda ukol yoki kapelnitsa kerak bo‘lsa, mos mutaxassisni ilova orqali topib buyurtma bering.",
+        "name": "Uyda tibbiy yordam",
+        "role": "Hamshira xizmati"
+      },
+      {
+        "text": "Online konsultatsiya orqali shifokor bilan masofadan bog‘laning va keyingi qadamni aniqlang.",
+        "name": "Masofaviy maslahat",
+        "role": "Shifokor xizmati"
+      },
+      {
+        "text": "Farzandingiz uchun tajribali enagani tanlang va kerakli kun hamda soatni belgilang.",
+        "name": "Ishonchli enaga",
+        "role": "Enagalik xizmati"
+      },
+      {
+        "text": "Bolalar massaji mutaxassisini uyga chaqiring — muolajalar soni va vaqtini o‘zingiz tanlaysiz.",
+        "name": "Bolalar massaji",
+        "role": "Massaj xizmati"
+      },
+      {
+        "text": "Laboratoriya tahlillariga yoziling va natijalarni ilovaning o‘zida ko‘ring.",
+        "name": "Tahlillar",
+        "role": "Laboratoriya xizmati"
+      },
+      {
+        "text": "Kerakli dorilarni yaqin dorixonadan toping va buyurtma holatini kuzatib boring.",
+        "name": "Dorilar",
+        "role": "Dorixona xizmati"
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Sog‘liq va parvarish haqida",
+    "title": "Foydali maqolalar, tavsiyalar va yangiliklar",
+    "description": "Sog‘liq, tibbiy xizmatlar, parvarish va mutaxassislar tavsiyalari haqida foydali ma’lumotlarni o‘qing.",
+    "author": "MyCare jamoasi",
+    "category": "MyCare blogi",
+    "readTime": "{minutes} daqiqa"
+  },
+  "blogPage": {
+    "home": "Bosh sahifa",
+    "blog": "Blog",
+    "breadcrumbs": "Sahifa yo‘li",
+    "authorLabel": "Muallif",
+    "related": "Boshqa yangilik va maqolalar"
+  },
+  "contactPage": {
+    "eyebrow": "Aloqa va yordam",
+    "title": ["MyCare", "Qo‘llab-quvvatlash xizmati"],
+    "description": "Buyurtma, to‘lov yoki xizmatlar bo‘yicha savollaringizni yuboring. Murojaatingizni o‘rganib chiqib, siz bilan bog‘lanamiz!",
+    "descriptionMobile": "Buyurtma, to‘lov yoki xizmat bo‘yicha savolingizni yozing.",
+    "appLabel": "MyCare ilovasi",
+    "appNote": "Jamoamiz murojaatingizni ko‘rib, sizga kerakli yo‘nalishda yordam beradi.",
+    "socialTitle": "Ijtimoiy tarmoqlar",
+    "info": [
+      {
+        "label": "Xizmat hududi",
+        "value": "Toshkent shahri va Farg‘ona viloyati"
+      },
+      {
+        "label": "Tibbiy xizmatdan foydalanish",
+        "value": "Tibbiy xizmatlardan MyCare mobil ilovasi orqali foydalaning"
+      }
+    ],
+    "form": {
+      "title": "Murojaat formasi",
+      "name": "Ismingiz",
+      "phone": "Telefon raqamingiz",
+      "service": "Xizmatni tanlang...",
+      "otherService": "Boshqa savol",
+      "message": "Murojaatingizni to‘liq yozing",
+      "messageMobile": "Qanday yordam kerak?",
+      "submit": "Yuborish",
+      "submitMobile": "Murojaat yuborish",
+      "success": "Rahmat! Murojaatingiz qabul qilindi, tez orada siz bilan bog‘lanamiz.",
+      "error": "Xatolik yuz berdi. Qayta urinib ko‘ring.",
+      "invalidPhone": "Telefon raqamini to‘liq kiriting."
+    }
+  },
+  "faqPage": {
+    "eyebrow": "Ko‘p so‘raladigan savollar",
+    "title": "Uyda tibbiy xizmatlar haqida aniq javoblar",
+    "description": "Uyga hamshira, ukol va tomchi qo‘yish bo‘yicha eng ko‘p beriladigan savollarga qisqa javoblar."
+  },
+  "reviewsPage": {
+    "eyebrow": "MyCare mijozlari",
+    "title": "MyCare ilovasi haqida mijozlar fikri",
+    "description": "Mijozlarimizning MyCare haqidagi fikrlari bilan tanishing",
+    "storiesLabel": "Mijozlar hikoyalari",
+    "stories": [
+      {
+        "title": "Buyurtma qabul qilish ketma-ketligi",
+        "tags": ["Uyda hamshira xizmati", "Online shifokor maslahati"]
+      },
+      {
+        "title": "Ilovada ro‘yxatdan o‘tish",
+        "tags": ["Uyda enaga xizmati", "Bolalar massaj mutaxassisi"]
+      },
+      {
+        "title": "MyCare orqali daromad",
+        "tags": ["Bolalar massaj mutaxassisi", "Keksalar parvarishi"]
+      }
+    ]
+  },
+  "servicesPage": {
+    "hero": {
+      "eyebrow": "Xizmatlar",
+      "title": "Uyda tibbiy va parvarish xizmatlari",
+      "description": "Hamshira, shifokor, enaga, bolalar massaji, klinika, laboratoriya va dorixona xizmatlaridan qulay foydalaning."
+    },
+    "eyebrow": "MyCare xizmatlari",
+    "titleBrand": "MyCare",
+    "title": "bilan barcha tibbiy xizmatlar bir ilovada",
+    "nurse": {
+      "title": "Uyda hamshira",
+      "description": "Mushak orasiga, tomir ichiga va teri ostiga inyeksiya qilish, tomchi muolajasi va boshqa hamshira xizmatlaridan oson foydalaning",
+      "name": "MyCare mutaxassisi",
+      "role": "Tekshirilgan hamshira",
+      "strip": "Uyda tibbiy yordam",
+      "imageAlt": "MyCare hamshirasi"
+    },
+    "app": {
+      "watermark": "MyCare",
+      "title": "Bir ilova",
+      "subtitle": "Ko‘p xizmat",
+      "description": "Hamshira, shifokor va parvarish xizmatlari — bir joyda."
+    },
+    "process": {
+      "title": "Jarayon aniq.",
+      "description": "Xizmatni tanlang, vaqtni belgilang va buyurtma holatini kuzating."
+    },
+    "doctor": {
+      "title": "Shifokor maslahati",
+      "description": "Onlayn yoki oflayn shaklda shifokor bilan maslahatlashib, kerakli tavsiyalarni oling."
+    },
+    "clinic": {
+      "title": "Klinikaga navbatga yozilish",
+      "description": "Kerakli klinika va shifokor qabuliga oldindan qulay tarzda yoziling.",
+      "note": "Oson"
+    },
+    "massage": {
+      "title": "Bolalar massaj xizmati",
+      "label": "Uyda parvarish",
+      "badge": "Tez"
+    },
+    "nanny": {
+      "title": "Enaga xizmati",
+      "label": "Uyda parvarish",
+      "badge": "Qulay"
+    },
+    "steps": {
+      "title": "3 qadam",
+      "description": "Xizmatni uch qadamda buyurtma qiling"
+    }
+  },
+  "registration": {
+    "form": {
+      "subtitle": "MyCare’ga ulanish uchun formani to‘ldiring",
+      "logoHint": "PNG yoki JPG, 5 MB gacha. 500×500px tavsiya etiladi.",
+      "removeLogo": "Logotipni olib tashlash",
+      "address": "Manzil",
+      "addressPlaceholder": "Masalan: Amir Temur ko‘chasi 15, Toshkent",
+      "phone": "Asosiy telefon raqami",
+      "phone2": "Qo‘shimcha telefon raqami (ixtiyoriy)",
+      "openTime": "Ochilish vaqti",
+      "closeTime": "Yopilish vaqti",
+      "map": "Xaritada joylashuvni belgilang",
+      "myLocation": "Joriy joylashuvim",
+      "submit": "Ariza yuborish",
+      "success": "Arizangiz muvaffaqiyatli yuborildi",
+      "error": "Xatolik yuz berdi, qaytadan urinib ko‘ring"
+    },
+    "kinds": {
+      "clinic": {
+        "title": "Klinikani ro‘yxatdan o‘tkazish",
+        "logo": "Klinika logotipi",
+        "name": "Klinika nomi",
+        "namePlaceholder": "Masalan: MyCare markaziy klinikasi",
+        "is24": "Klinika 24/7 ishlaydi"
+      },
+      "pharmacy": {
+        "title": "Dorixonani ro‘yxatdan o‘tkazish",
+        "logo": "Dorixona logotipi",
+        "name": "Dorixona nomi",
+        "namePlaceholder": "Masalan: MyCare markaziy dorixonasi",
+        "is24": "Dorixona 24/7 ishlaydi"
+      },
+      "laboratory": {
+        "title": "Laboratoriyani ro‘yxatdan o‘tkazish",
+        "logo": "Laboratoriya logotipi",
+        "name": "Laboratoriya nomi",
+        "namePlaceholder": "Masalan: MyCare markaziy laboratoriyasi",
+        "is24": "Laboratoriya 24/7 ishlaydi"
+      }
+    },
+    "list": {
+      "label": "Yaqin atrofdagi joylar",
+      "near": "Yaqin",
+      "inApp": "Ilovada ko‘ring",
+      "hours": "Ish vaqti",
+      "details": "Batafsil",
+      "infoInApp": "Ma’lumot ilovada",
+      "away": "{distance} uzoqda",
+      "allDay": "24/7",
+      "empty": "Hozircha bu yerda hech narsa yo‘q",
+      "tabs": {
+        "clinic": "Klinikalar",
+        "pharmacy": "Dorixonalar",
+        "laboratory": "Laboratoriyalar"
+      }
+    }
+  },
+  "cta": {
+    "title": "Yordam\nuyga\nkeladi!",
+    "question": "Uyga hamshira kerakmi?",
+    "description": "Kerakli xizmatni tanlang — qolgan jarayon MyCare ilovasida ko‘rinadi.",
+    "button": "Ilovani yuklab oling",
+    "mobileLead": "Yordam\nkerak\nbo‘lsa",
+    "mobileTitle": "Yordam\nuyga\nkeladi",
+    "siteLabel": "Sayt",
+    "appLabel": "Ilova"
+  },
+  "footer": {
+    "linksTitle": "Havolalar",
+    "socialTitle": "Ijtimoiy tarmoqlar",
+    "links": {
+      "home": "Bosh sahifa",
+      "about": "MyCare haqida",
+      "services": "Xizmatlar",
+      "contact": "Aloqa",
+      "blog": "Blog",
+      "privacy": "Maxfiylik",
+      "download": "Ilovani yuklash"
+    },
+    "partner": {
+      "title": "MyCare bilan hamkorlik qilishni istaysizmi?",
+      "description": "Telefon raqamingizni qoldiring — siz bilan bog‘lanamiz!",
+      "placeholder": "Telefon raqamingiz",
+      "submit": "Bog‘lanish",
+      "success": "Rahmat! Tez orada siz bilan bog‘lanamiz.",
+      "error": "Xatolik yuz berdi. Qayta urinib ko‘ring.",
+      "invalid": "Telefon raqamini to‘liq kiriting."
+    },
+    "qrAlt": "MyCare ilovasini yuklab olish uchun QR kod",
+    "copyright": "© {year} MyCare. Barcha huquqlar himoyalangan",
+    "privacyPolicy": "Maxfiylik siyosati",
+    "termsConditions": "Foydalanish shartlari",
+    "slogan": "Uyda\nhamshira.\nSiz uchun\nqulay.",
+    "download": "Yuklab olish"
+  },
+  "aboutPage": {
+    "title": {
+      "lead": ["MyCare bilan", "tibbiy yordam"],
+      "main": ["uyingizga", "yanada yaqinroq"]
+    },
+    "servicesTitle": "MyCare xizmatlari",
+    "services": [
+      "Uyda hamshira xizmati",
+      "Shifokor konsultatsiyasi",
+      "Klinikaga qabulga yozilish",
+      "Enaga xizmati",
+      "Bolalar massaji mutaxassisi",
+      "Laboratoriya xizmati",
+      "Dorixona xizmati"
+    ],
+    "imageAlt": "MyCare ilovasi telefonda",
+    "note": "MyCare orqali uyga hamshira, shifokor konsultatsiyasi va parvarish xizmatlarini qulay vaqtga buyurtma qiling.",
+    "advantages": {
+      "eyebrow": "Afzalliklar",
+      "title": "Nega MyCare?",
+      "columns": {
+        "advantage": "Afzallik",
+        "description": "Tavsif",
+        "result": "Natija"
+      },
+      "items": [
+        {
+          "title": "Malakali mutaxassislar",
+          "description": "Barcha turdagi tibbiy mutaxassislar rasmiy ish tajribasiga ega, oliy ma’lumotli va MyCarening rasmiy sertifikatiga ega hisoblanadi.",
+          "result": "Ishonchli"
+        },
+        {
+          "title": "Uyda tibbiy yordam",
+          "description": "Tibbiy xizmat sizga mos manzilda va vaqtda amalga oshiriladi, hech qanday ortiqcha kutish va muammolarsiz.",
+          "result": "Qulay"
+        },
+        {
+          "title": "Oson ilova",
+          "description": "Ilova orqali mutaxassis chaqirish juda qulay, shunchaki bir-nechta bosishlar orqali mutaxassis uyingizda bo‘ladi.",
+          "result": "Tushunarli"
+        },
+        {
+          "title": "Barcha tibbiy xizmat bir ilovada",
+          "description": "Hamshira, shifokor, enaga, bolalar massaj mutaxassisi, klinika, laboratoriyalar va dorixonalar xizmatini yagona ilovada topishingiz mumkin.",
+          "result": "Bir joyda"
+        }
+      ]
+    },
+    "join": {
+      "eyebrow": "MyCare",
+      "eyebrowMobile": "MyCare xizmatlari",
+      "title": "MyCare orqali qo‘shimcha daromad qiling!",
+      "subtitle": "Mutaxassis sifatida qo‘shiling",
+      "description": "Hamshira, shifokor, enaga yoki bolalar massaji mutaxassisi bo‘lsangiz, MyCare orqali mijozlarga yordam bering.",
+      "cta": "Ariza topshirish",
+      "quote": "MyCare foydalanuvchi va mutaxassisni bitta tizimda bog‘laydi:",
+      "quoteAccent": "Xizmatni tanlashdan buyurtma yakunigacha.",
+      "cards": [
+        {
+          "name": "Hamshira",
+          "tag": "Uyda hamshira",
+          "caption": "Tibbiy xizmat"
+        },
+        {
+          "name": "Shifokor",
+          "tag": "Onlayn konsultatsiya",
+          "caption": "Masofaviy maslahat"
+        },
+        {
+          "name": "Enaga",
+          "tag": "Uyda parvarish",
+          "caption": "Enaga xizmati"
+        },
+        {
+          "name": "Bolalar massaji mutaxassisi",
+          "tag": "Bola rivoji",
+          "caption": "Uyda tarbiyachi"
+        }
+      ]
+    },
+    "quote": {
+      "text": "Sog‘liq uchun kerakli yordam — oson va yaqin.",
+      "author": "MyCare jamoasi",
+      "role": "Tibbiy xizmatlar ilovasi"
+    },
+    "features": {
+      "eyebrow": "MyCare imkoniyatlari",
+      "title": "MyCare uyga hamshira chaqirish, onlayn konsultatsiya va parvarish xizmatlarini bitta qulay jarayonda birlashtiradi.",
+      "slogan": ["Sizning sog‘lig‘ingiz", "Bizning mas’uliyatimiz"],
+      "items": [
+        {
+          "value": "Uyda",
+          "title": "Hamshira xizmati",
+          "description": "Malakali hamshiralar qulay vaqtda uyingizga kelib, muolajalarni bajaradi."
+        },
+        {
+          "value": "Onlayn",
+          "title": "Shifokor konsultatsiyasi",
+          "description": "Shifokor bilan masofadan bog‘lanib, tezkor maslahat oling."
+        },
+        {
+          "value": "Ishonchli",
+          "title": "Enaga xizmati",
+          "description": "Farzandingiz uchun tekshirilgan, tajribali enagani tanlang."
+        },
+        {
+          "value": "Bolalarga",
+          "title": "Massaj mutaxassisi",
+          "description": "Bolalar massaji mutaxassisi qulay vaqtda uyingizga keladi."
+        },
+        {
+          "value": "1 ilovada",
+          "title": "Barcha xizmatlar",
+          "description": "Hamshira, shifokor, enaga va bolalar massaji mutaxassisi bir platformada."
+        }
+      ]
+    },
+    "compare": {
+      "eyebrow": "Nega MyCare",
+      "title": "Nega MyCare’ni tanlashadi?",
+      "description": "Mutaxassisni tanlang, vaqtni belgilang va buyurtma holatini kuzating.",
+      "old": {
+        "label": "Eski usul",
+        "title": "Oddiy qidiruv:",
+        "items": [
+          "Tanishlar, Telegram yoki internetdan mutaxassis izlash",
+          "Narxni alohida so‘rash va kelishish",
+          "Mutaxassis malakasini tekshirish qiyin",
+          "Vaqt va manzilni telefon orqali kelishish",
+          "Buyurtma tafsilotlari yozishmalarda qolib ketadi",
+          "Muammo yuzaga kelsa kimga murojaat qilish noaniq"
+        ]
+      },
+      "mycare": {
+        "title": "MyCare:",
+        "items": [
+          "Kerakli mutaxassisni\nilovadan tanlash",
+          "Tekshiruvdan\no‘tgan mutaxassislar",
+          "Xizmat narxini\nbuyurtmadan oldin ko‘rish",
+          "Vaqt va manzilni\nilovada belgilash",
+          "Buyurtma holati va\ntarixini ilovada ko‘rish",
+          "Ilova ichidagi\nqo‘llab-quvvatlash xizmati"
+        ],
+        "imageAlt": "MyCare ilovasi ochilgan telefon"
+      }
+    }
+  },
+  "sendModal": {
+    "tel": "Telefon",
+    "title": {
+      "selectRegion": "Hududni tanlang",
+      "thankYou": "Rahmat!"
+    },
+    "subtitle": {
+      "selectRegion": "MyCare o'z faoliyatini qaysi viloyatda davom ettirishini istaysiz",
+      "success": "Sizning ovozingiz muvaffaqiyatli qabul qilindi!"
+    },
+    "successCard": {
+      "forRegionSuffix": "uchun ovozingiz muvaffaqiyatli qabul qilindi!",
+      "unknown": "Noma'lum"
+    },
+    "notify": {
+      "title": "Xabardor bo'lishni xohlaysizmi?",
+      "desc": "Hududingizda xizmat ishga tushganda sizga SMS xabar yuboramiz."
+    },
+    "inputs": {
+      "phonePlaceholder": "+998 99 999 99 99",
+      "searchPlaceholder": "Hududni qidiring"
+    },
+    "actions": {
+      "skip": "O'tkazib yuborish",
+      "send": "Yuborish",
+      "vote": "Ovoz berish"
+    },
+    "toast": {
+      "success": "Muvaffaqiyatli",
+      "error": "Xatolik"
+    },
+    "voted": "Siz allaqachon ovoz bergansiz !!!",
+    "ok": "Tushunarli"
+  },
+  "metadata": {
+    "pharmacyForm": {
+      "title": "Dorixonani ro'yxatga qo'shish",
+      "description": "MyCare platformasida dorixonangizni ro'yxatga qo'shing. Yangi mijozlarga yeting va brendingizni kuchaytiring."
+    },
+    "privacyPolicy": {
+      "title": "Maxfiylik siyosati",
+      "description": "MyCare maxfiylik siyosati — shaxsiy ma'lumotlaringiz qanday to'planishi, ishlatilishi va himoya qilinishi haqida to'liq ma'lumot."
+    },
+    "clinicForm": {
+      "title": "Klinikada mutaxassisga yozilish | MyCare",
+      "description": "MyCare orqali klinikada kerakli mutaxassisga qulay tarzda yoziling. Ma’lumotlaringizni qoldiring va siz bilan bog‘lanamiz."
+    },
+    "about": {
+      "title": "MyCare haqida",
+      "description": "MyCare — uyga hamshira, shifokor konsultatsiyasi, enaga, laboratoriya va dorixona xizmatlarini bitta ilovada jamlagan platforma."
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "Sog‘liq, tibbiy xizmatlar, parvarish va mutaxassislar tavsiyalari haqida foydali maqolalar."
+    },
+    "contact": {
+      "title": "Aloqa",
+      "description": "MyCare qo‘llab-quvvatlash xizmati: buyurtma, to‘lov yoki xizmatlar bo‘yicha savollaringizni yuboring."
+    },
+    "faq": {
+      "title": "Ko‘p so‘raladigan savollar",
+      "description": "Uyga hamshira, ukol va tomchi qo‘yish bo‘yicha eng ko‘p beriladigan savollarga qisqa javoblar."
+    },
+    "reviews": {
+      "title": "MyCare ilovasi haqida mijozlar fikri",
+      "description": "Mijozlarimizning MyCare haqidagi fikrlari bilan tanishing."
+    },
+    "services": {
+      "title": "Xizmatlar",
+      "description": "Hamshira, shifokor, enaga, bolalar massaji, klinika, laboratoriya va dorixona xizmatlaridan MyCare orqali qulay foydalaning."
+    },
+    "laboratoryForm": {
+      "title": "Laboratoriyani ro‘yxatga qo‘shish",
+      "description": "Laboratoriyangizni MyCare platformasiga qo‘shing va yangi mijozlarga yeting."
+    }
+  },
+  "alt": {
+    "download_app": "MyCare ilovasini yuklab olish",
+    "call_nurse_home": "Uyga hamshira chaqirish",
+    "online_nurse": "Online hamshira",
+    "nursing_service": "Hamshira xizmati",
+    "call_nanny_home": "Uyga enaga chaqirish",
+    "mycare_app": "MyCare ilovasi",
+    "mycare_sos": "MyCare SOS",
+    "online_appointment": "Online qabulga yozilish",
+    "call_specialist": "MyCare orqali mutaxxasis chaqirish",
+    "nanny_service": "MyCare enaga xizmati"
+  }
+}

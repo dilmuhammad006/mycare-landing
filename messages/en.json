@@ -1,0 +1,749 @@
+{
+  "Brand": "MyCare",
+  "title": "MyCare - Affordable and convenient medical care and healthcare services!",
+  "description": "No more waiting in line at clinics, searching for a doctor from afar, or needing to consult a doctor or nurse at home.",
+  "intro": {
+    "health": "Your\nhealth",
+    "responsibility": "Our\nresponsibility",
+    "label": "Medical app",
+    "edition": "(WDX® — 05)",
+    "tagline": "Visual thinker",
+    "mobileService": "Medical\nservice",
+    "mobileTrust": "Who you\ncan trust."
+  },
+  "hero": {
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "lead1": "With the <b>MyCare</b> app you can now",
+    "lead2": "call a nurse, a nanny or a kids’",
+    "lead3": "massage specialist to your home",
+    "lead4": "<b>in 2 minutes</b>. Get the MyCare app",
+    "lead5": "<i>right now</i>",
+    "qrAlt": "QR code to download the MyCare app"
+  },
+  "partners": {
+    "title": "Our partners",
+    "items": {
+      "nurse": "Nurse",
+      "doctor": "Doctor",
+      "nanny": "Nanny",
+      "massage": "Massage",
+      "laboratory": "Laboratory",
+      "clinic": "Clinic",
+      "pharmacy": "Pharmacy"
+    }
+  },
+  "stats": {
+    "title": "MyCare in numbers",
+    "items": {
+      "nurses": {
+        "label": "Qualified nurses",
+        "description": "Experienced, qualified nurses ready to provide the care you need at home."
+      },
+      "orders": {
+        "label": "Orders",
+        "description": "Users have booked thousands of medical services through MyCare quickly and easily."
+      },
+      "clinics": {
+        "label": "Clinics",
+        "description": "Find clinics of every specialty on one platform and book the right specialist in advance."
+      },
+      "users": {
+        "label": "Users",
+        "description": "Thousands of people find the medical services they need on MyCare and use them with ease."
+      },
+      "daily": {
+        "label": "Daily users",
+        "description": "Over a thousand people use health services through MyCare every day."
+      }
+    }
+  },
+  "navigation": {
+    "blog": "Blog",
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "faq": "FAQ",
+    "pharmacy": "Pharmacy",
+    "clinic": "Clinic",
+    "more": "Extra menu",
+    "laboratory": "Laboratory",
+    "contact": "Contact",
+    "reviews": "Reviews",
+    "download": "Download",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Choose language"
+  },
+  "about": {
+    "eyebrow": "About MyCare",
+    "statement": "MyCare brings medical and care services together on one platform, making it easy to find the help you need and use it."
+  },
+  "benefits": {
+    "eyebrow": "Why people choose MyCare",
+    "title": "Finding the care you need is easy with <brand>MyCare</brand>.",
+    "app": {
+      "title": "The MyCare app",
+      "description": "Call a specialist, book a doctor or a clinic, and use the medical services you need in one app.",
+      "imageAlt": "The MyCare app on a phone held in a hand"
+    },
+    "home": {
+      "title": "Medical care at home",
+      "description": "Choose a nurse, doctor, nanny or kids’ massage specialist to suit your needs.",
+      "chips": {
+        "nurse": "Nurse at home",
+        "nanny": "Nanny",
+        "massage": "Kids’ massage",
+        "doctor": "Doctor consultation",
+        "medical": "Medical care at home",
+        "online": "Online advice",
+        "care": "Home care"
+      }
+    },
+    "track": {
+      "title": "Track your specialist",
+      "description": "Follow your order status in the app and stay in touch with the specialist.",
+      "cta": "Call a nurse",
+      "steps": {
+        "choose": "Choose a service",
+        "address": "Set address and time",
+        "confirm": "Waiting for confirmation",
+        "treatment": "Treatment at home",
+        "finish": "Service complete",
+        "rate": "Rate"
+      }
+    },
+    "banner": {
+      "title": "Call a nurse to your home in Tashkent — MyCare",
+      "cta": "Download"
+    },
+    "consult": {
+      "title": "Online doctor consultation",
+      "description": "Consult a doctor remotely through MyCare and get advice without leaving home.",
+      "doctor": "Abdusamad Malikov",
+      "tags": ["Cardiologist", "Arrhythmologist"],
+      "patients": "123 patients",
+      "reviews": "126 reviews",
+      "statusTitle": "Order status",
+      "status": {
+        "created": "Order created",
+        "waiting": "Waiting for the doctor",
+        "waitingNote": "In progress",
+        "done": "Completed"
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "How to order?",
+    "title": "The care you need — at your home!",
+    "description": "Book a nurse, a nanny, a kids’ massage or a doctor. Make clinic appointments and find labs and pharmacies with MyCare.",
+    "steps": {
+      "step1": {
+        "title": "Choose the service you need!",
+        "description": "Pick the right one from MyCare’s medical and care services"
+      },
+      "step2": {
+        "title": "Set the address and time",
+        "description": "Enter your address and choose a time that suits you."
+      },
+      "step3": {
+        "title": "Get help from a qualified nurse at home",
+        "description": "We find an experienced nurse near your home."
+      },
+      "step4": {
+        "title": "A nurse at your door in no time",
+        "description": "A MyCare specialist arrives at the scheduled time and provides the service."
+      },
+      "step5": {
+        "title": "Rate the result",
+        "description": "When the service is done, rate the specialist and manage your next orders."
+      }
+    }
+  },
+  "why": {
+    "eyebrow": "Why MyCare?",
+    "title": "Everything your health needs — in one app",
+    "smart": {
+      "title": "A smart solution for your health",
+      "description": "MyCare is a digital platform for getting medical services quickly, conveniently and reliably."
+    },
+    "always": {
+      "eyebrow": "A nurse is always with you!",
+      "title": "24/7\nservice",
+      "imageAlt": "A nurse running"
+    },
+    "ai": {
+      "title": "MyCare AI",
+      "description": "Get instant answers to your order questions with MyCare AI"
+    }
+  },
+  "serviceList": {
+    "title": "Our services",
+    "order": "Order now",
+    "items": {
+      "nurse": {
+        "title": "Nurse at home",
+        "description": "Injections, IV drips, dressings and other procedures done at your home."
+      },
+      "doctor": {
+        "title": "Doctor consultation",
+        "description": "Consult experienced doctors online or at home."
+      },
+      "clinic": {
+        "title": "Clinic appointments",
+        "description": "Pick the specialist you need and book a convenient time with no queue."
+      },
+      "nanny": {
+        "title": "Nanny services",
+        "description": "Trusted, verified nannies for children and the elderly."
+      },
+      "massage": {
+        "title": "Kids’ massage",
+        "description": "Skilled massage therapists run sessions for your child at home."
+      },
+      "laboratory": {
+        "title": "Lab tests",
+        "description": "Give samples at home and get your results in the app."
+      },
+      "pharmacy": {
+        "title": "Pharmacy",
+        "description": "Find the medicines you need and compare prices."
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Got questions?\nWe’ve got answers!",
+    "description": "Find answers to the most common questions about MyCare services and how to use them!",
+    "support": {
+      "title": "Didn’t find an answer?",
+      "description": "Contact the MyCare support team.",
+      "cta": "Contact us"
+    },
+    "questions": [
+      {
+        "question": "What services can I order through MyCare?",
+        "answer": "With MyCare you can call a nurse, nanny, children’s nurse or kids’ massage specialist to your home, book a doctor or a clinic, and use lab and pharmacy services.\n\nNursing services include intramuscular, intravenous and subcutaneous injections, IV drips, catheter placement, wound dressing, blood pressure and blood sugar checks, electrophoresis, darsonval and more. Dedicated nursing services for children are available too."
+      },
+      {
+        "question": "How does calling a nurse to my home work?",
+        "answer": "To call a nurse to your home with MyCare, first enter your address or pin it on the map. Then open the “Call a nurse” section and choose the service you need. If needed, you can add several services to one order and choose the specialist’s gender. Check the selected services and the total price, then confirm the order with the “Call” button. Once the order is accepted, a specialist is assigned and the nurse comes to your address to provide the selected service."
+      },
+      {
+        "question": "Are specialists’ documents and qualifications checked?",
+        "answer": "Yes. All MyCare specialists have relevant higher education, hands-on work experience and the required certificates. Before they start working on the platform, their documents are verified and they go through an interview."
+      },
+      {
+        "question": "Which regions of Uzbekistan do MyCare specialists cover?",
+        "answer": "MyCare specialists currently work <b>in Tashkent and the Fergana region</b>. Over the coming months we plan to expand step by step and start working <b>in every region of Uzbekistan</b>."
+      },
+      {
+        "question": "Can I choose several services in one order?",
+        "answer": "Yes. With MyCare you can choose several services in one order. For example, you can select several nursing procedures at once and place them as a single order. All selected services are collected in the order and the total price is calculated automatically."
+      },
+      {
+        "question": "How is the price calculated?",
+        "answer": "The price of the selected services is calculated automatically in the MyCare app. The final price also includes the specialist’s travel fee: <b>6,000 UZS</b> per km, and the travel fee <b>never exceeds 36,000 UZS</b>. You can see the services and the total amount in the app before confirming the order."
+      },
+      {
+        "question": "Where do I go if I’m unhappy with a service?",
+        "answer": "If you have a question, problem or complaint about a service, contact the <b>support team</b> inside the MyCare app. Your request will be reviewed and you will get the help you need to resolve it."
+      }
+    ]
+  },
+  "highlights": {
+    "featured": {
+      "brand": "MyCare",
+      "title": "Every service in one app",
+      "text": "With MyCare you can choose a service, book a time and track your specialist’s status.",
+      "name": "Easy ordering",
+      "role": "MyCare app"
+    },
+    "items": [
+      {
+        "text": "Need an injection or an IV drip at home? Find the right specialist and book them in the app.",
+        "name": "Care at home",
+        "role": "Nurse service"
+      },
+      {
+        "text": "Talk to a doctor remotely through an online consultation and figure out your next step.",
+        "name": "Remote consultation",
+        "role": "Doctor service"
+      },
+      {
+        "text": "Choose an experienced nanny for your child and pick the day and hours you need.",
+        "name": "Trusted nanny",
+        "role": "Nanny service"
+      },
+      {
+        "text": "Book a children’s massage specialist at home — you choose the number of sessions and the time.",
+        "name": "Children’s massage",
+        "role": "Massage service"
+      },
+      {
+        "text": "Book lab tests and see your results right in the app.",
+        "name": "Lab tests",
+        "role": "Laboratory service"
+      },
+      {
+        "text": "Find the medicines you need at a nearby pharmacy and track your order.",
+        "name": "Medicines",
+        "role": "Pharmacy service"
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Health and care",
+    "title": "Helpful articles, tips and news",
+    "description": "Read helpful information about health, medical services, care and advice from specialists.",
+    "author": "MyCare team",
+    "category": "MyCare blog",
+    "readTime": "{minutes} minutes"
+  },
+  "blogPage": {
+    "home": "Home",
+    "blog": "Blog",
+    "breadcrumbs": "Breadcrumb",
+    "authorLabel": "Author",
+    "related": "More news and articles"
+  },
+  "contactPage": {
+    "eyebrow": "Contact and support",
+    "title": ["MyCare", "Support service"],
+    "description": "Send us your questions about orders, payments or services. We’ll review your request and get back to you!",
+    "descriptionMobile": "Write to us about an order, payment or service.",
+    "appLabel": "MyCare app",
+    "appNote": "Our team will review your request and point you in the right direction.",
+    "socialTitle": "Social media",
+    "info": [
+      {
+        "label": "Service area",
+        "value": "Tashkent city and Fergana region"
+      },
+      {
+        "label": "Using medical services",
+        "value": "Use medical services through the MyCare mobile app"
+      }
+    ],
+    "form": {
+      "title": "Contact form",
+      "name": "Your name",
+      "phone": "Your phone number",
+      "service": "Choose a service...",
+      "otherService": "Other question",
+      "message": "Describe your request in full",
+      "messageMobile": "How can we help?",
+      "submit": "Send",
+      "submitMobile": "Send request",
+      "success": "Thank you! We’ve received your request and will contact you soon.",
+      "error": "Something went wrong. Please try again.",
+      "invalidPhone": "Enter the full phone number."
+    }
+  },
+  "faqPage": {
+    "eyebrow": "Frequently asked questions",
+    "title": "Clear answers about medical care at home",
+    "description": "Short answers to the most common questions about home nurses, injections and IV drips."
+  },
+  "reviewsPage": {
+    "eyebrow": "MyCare customers",
+    "title": "What customers say about the MyCare app",
+    "description": "See what our customers think about MyCare",
+    "storiesLabel": "Customer stories",
+    "stories": [
+      {
+        "title": "How an order is accepted",
+        "tags": ["Home nurse service", "Online doctor consultation"]
+      },
+      {
+        "title": "Signing up in the app",
+        "tags": ["Home nanny service", "Children’s massage specialist"]
+      },
+      {
+        "title": "Earning with MyCare",
+        "tags": ["Children’s massage specialist", "Elderly care"]
+      }
+    ]
+  },
+  "servicesPage": {
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Medical and care services at home",
+      "description": "Nurses, doctors, nannies, children’s massage, clinics, labs and pharmacies — all easy to use."
+    },
+    "eyebrow": "MyCare services",
+    "titleBrand": "MyCare",
+    "title": "puts every medical service in one app",
+    "nurse": {
+      "title": "Nurse at home",
+      "description": "Intramuscular, intravenous and subcutaneous injections, IV drips and other nursing services, made easy",
+      "name": "MyCare specialist",
+      "role": "Verified nurse",
+      "strip": "Medical care at home",
+      "imageAlt": "MyCare nurse"
+    },
+    "app": {
+      "watermark": "MyCare",
+      "title": "One app",
+      "subtitle": "Many services",
+      "description": "Nurses, doctors and care services — in one place."
+    },
+    "process": {
+      "title": "Clear process.",
+      "description": "Choose a service, set the time and track your order status."
+    },
+    "doctor": {
+      "title": "Doctor consultation",
+      "description": "Consult a doctor online or in person and get the advice you need."
+    },
+    "clinic": {
+      "title": "Clinic appointments",
+      "description": "Book an appointment with the right clinic and doctor in advance.",
+      "note": "Easy"
+    },
+    "massage": {
+      "title": "Children’s massage",
+      "label": "Care at home",
+      "badge": "Fast"
+    },
+    "nanny": {
+      "title": "Nanny service",
+      "label": "Care at home",
+      "badge": "Convenient"
+    },
+    "steps": {
+      "title": "3 steps",
+      "description": "Order a service in three steps"
+    }
+  },
+  "registration": {
+    "form": {
+      "subtitle": "Fill out the form to connect to MyCare",
+      "logoHint": "PNG or JPG up to 5MB. 500×500px recommended.",
+      "removeLogo": "Remove logo",
+      "address": "Address",
+      "addressPlaceholder": "e.g. 15 Amir Temur Avenue, Tashkent",
+      "phone": "Primary phone number",
+      "phone2": "Secondary phone number (optional)",
+      "openTime": "Opening time",
+      "closeTime": "Closing time",
+      "map": "Select location on map",
+      "myLocation": "My location",
+      "submit": "Submit application",
+      "success": "Your application has been submitted successfully",
+      "error": "Something went wrong, please try again"
+    },
+    "kinds": {
+      "clinic": {
+        "title": "Add your clinic",
+        "logo": "Clinic logo",
+        "name": "Clinic name",
+        "namePlaceholder": "e.g. MyCare Central Clinic",
+        "is24": "This clinic operates 24/7"
+      },
+      "pharmacy": {
+        "title": "Add your pharmacy",
+        "logo": "Pharmacy logo",
+        "name": "Pharmacy name",
+        "namePlaceholder": "e.g. MyCare Central Pharmacy",
+        "is24": "This pharmacy operates 24/7"
+      },
+      "laboratory": {
+        "title": "Add your laboratory",
+        "logo": "Laboratory logo",
+        "name": "Laboratory name",
+        "namePlaceholder": "e.g. MyCare Central Lab",
+        "is24": "This laboratory operates 24/7"
+      }
+    },
+    "list": {
+      "label": "Places nearby",
+      "near": "Nearby",
+      "inApp": "See in the app",
+      "hours": "Opening hours",
+      "details": "Details",
+      "infoInApp": "Details in the app",
+      "away": "{distance} away",
+      "allDay": "24/7",
+      "empty": "Nothing here yet",
+      "tabs": {
+        "clinic": "Clinics",
+        "pharmacy": "Pharmacies",
+        "laboratory": "Laboratories"
+      }
+    }
+  },
+  "cta": {
+    "title": "Help\ncomes\nhome!",
+    "question": "Need a nurse at home?",
+    "description": "Choose the service you need — the rest of the process shows up in the MyCare app.",
+    "button": "Download the app",
+    "mobileLead": "When\nyou need\nhelp",
+    "mobileTitle": "Help\ncomes\nhome",
+    "siteLabel": "Website",
+    "appLabel": "App"
+  },
+  "footer": {
+    "linksTitle": "Links",
+    "socialTitle": "Social media",
+    "links": {
+      "home": "Home",
+      "about": "About MyCare",
+      "services": "Services",
+      "contact": "Contact",
+      "blog": "Blog",
+      "privacy": "Privacy",
+      "download": "Download the app"
+    },
+    "partner": {
+      "title": "Want to partner with MyCare?",
+      "description": "Leave your phone number — we’ll get in touch!",
+      "placeholder": "Your phone number",
+      "submit": "Get in touch",
+      "success": "Thank you! We’ll contact you soon.",
+      "error": "Something went wrong. Please try again.",
+      "invalid": "Please enter the full phone number."
+    },
+    "qrAlt": "QR code to download the MyCare app",
+    "copyright": "© {year} MyCare. All rights reserved",
+    "privacyPolicy": "Privacy policy",
+    "termsConditions": "Terms of use",
+    "slogan": "A nurse\nat home.\nMade easy\nfor you.",
+    "download": "Download"
+  },
+  "aboutPage": {
+    "title": {
+      "lead": ["With MyCare", "medical care"],
+      "main": ["comes even", "closer to home"]
+    },
+    "servicesTitle": "MyCare services",
+    "services": [
+      "Nurse at home",
+      "Doctor consultation",
+      "Clinic appointments",
+      "Nanny service",
+      "Children’s massage specialist",
+      "Laboratory service",
+      "Pharmacy service"
+    ],
+    "imageAlt": "The MyCare app on a phone",
+    "note": "With MyCare, book a nurse at home, a doctor consultation or care services at a time that suits you.",
+    "advantages": {
+      "eyebrow": "Advantages",
+      "title": "Why MyCare?",
+      "columns": {
+        "advantage": "Advantage",
+        "description": "Description",
+        "result": "Result"
+      },
+      "items": [
+        {
+          "title": "Qualified specialists",
+          "description": "Every medical specialist has official work experience, higher education and an official MyCare certificate.",
+          "result": "Reliable"
+        },
+        {
+          "title": "Medical care at home",
+          "description": "Care is provided at the address and time that suit you, with no extra waiting or hassle.",
+          "result": "Convenient"
+        },
+        {
+          "title": "Easy-to-use app",
+          "description": "Calling a specialist through the app is simple: just a few taps and a specialist is at your door.",
+          "result": "Clear"
+        },
+        {
+          "title": "Every medical service in one app",
+          "description": "Nurses, doctors, nannies, children’s massage specialists, clinics, laboratories and pharmacies, all in a single app.",
+          "result": "All in one"
+        }
+      ]
+    },
+    "join": {
+      "eyebrow": "MyCare",
+      "eyebrowMobile": "MyCare services",
+      "title": "Earn extra income with MyCare!",
+      "subtitle": "Join as a specialist",
+      "description": "If you are a nurse, doctor, nanny or children’s massage specialist, help clients through MyCare.",
+      "cta": "Apply now",
+      "quote": "MyCare connects clients and specialists in one system:",
+      "quoteAccent": "from choosing a service to completing the order.",
+      "cards": [
+        {
+          "name": "Nurse",
+          "tag": "Nurse at home",
+          "caption": "Medical service"
+        },
+        {
+          "name": "Doctor",
+          "tag": "Online consultation",
+          "caption": "Remote advice"
+        },
+        {
+          "name": "Nanny",
+          "tag": "Home care",
+          "caption": "Nanny service"
+        },
+        {
+          "name": "Children’s massage specialist",
+          "tag": "Child development",
+          "caption": "Caregiver at home"
+        }
+      ]
+    },
+    "quote": {
+      "text": "The care your health needs — easy and close by.",
+      "author": "MyCare team",
+      "role": "Medical services app"
+    },
+    "features": {
+      "eyebrow": "MyCare features",
+      "title": "MyCare brings home nurse visits, online consultations and care services together in one simple flow.",
+      "slogan": ["Your health", "Our responsibility"],
+      "items": [
+        {
+          "value": "At home",
+          "title": "Nurse service",
+          "description": "Qualified nurses come to your home at a convenient time to carry out procedures."
+        },
+        {
+          "value": "Online",
+          "title": "Doctor consultation",
+          "description": "Reach a doctor remotely and get quick advice."
+        },
+        {
+          "value": "Trusted",
+          "title": "Nanny service",
+          "description": "Choose a vetted, experienced nanny for your child."
+        },
+        {
+          "value": "For kids",
+          "title": "Massage specialist",
+          "description": "A children’s massage specialist comes to your home at a convenient time."
+        },
+        {
+          "value": "1 app",
+          "title": "Every service",
+          "description": "Nurse, doctor, nanny and children’s massage specialist on one platform."
+        }
+      ]
+    },
+    "compare": {
+      "eyebrow": "Why MyCare",
+      "title": "Why people choose MyCare",
+      "description": "Pick a specialist, set the time and track your order.",
+      "old": {
+        "label": "The old way",
+        "title": "Searching around:",
+        "items": [
+          "Looking for a specialist through friends, Telegram or the internet",
+          "Asking about and negotiating the price separately",
+          "Hard to verify a specialist’s qualifications",
+          "Arranging time and address over the phone",
+          "Order details get lost in chats",
+          "Unclear who to contact if something goes wrong"
+        ]
+      },
+      "mycare": {
+        "title": "MyCare:",
+        "items": [
+          "Pick the right\nspecialist in the app",
+          "Verified\nspecialists",
+          "See the price\nbefore you order",
+          "Set time and\naddress in the app",
+          "Order status and\nhistory in the app",
+          "In-app\nsupport"
+        ],
+        "imageAlt": "Phone with the MyCare app open"
+      }
+    }
+  },
+  "sendModal": {
+    "tel": "Phone",
+    "title": {
+      "selectRegion": "Select a region",
+      "thankYou": "Thank you!"
+    },
+    "subtitle": {
+      "selectRegion": "In which region would you like MyCare to continue its operations?",
+      "success": "Your vote has been successfully received!"
+    },
+    "successCard": {
+      "forRegionSuffix": "your vote has been successfully received!",
+      "unknown": "Unknown"
+    },
+    "notify": {
+      "title": "Would you like to be notified?",
+      "desc": "We will send you an SMS when the service becomes available in your region."
+    },
+    "inputs": {
+      "phonePlaceholder": "+998 99 999 99 99",
+      "searchPlaceholder": "Search for a region"
+    },
+    "actions": {
+      "skip": "Skip",
+      "send": "Send",
+      "vote": "Vote"
+    },
+    "toast": {
+      "success": "Success",
+      "error": "Error"
+    },
+    "voted": "You have already voted !!!",
+    "ok": "Understandable"
+  },
+  "metadata": {
+    "pharmacyForm": {
+      "title": "Register Your Pharmacy",
+      "description": "Register your pharmacy on the MyCare platform. Reach new customers and strengthen your brand in Tashkent."
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy",
+      "description": "MyCare Privacy Policy — learn how your personal data is collected, used, and protected."
+    },
+    "clinicForm": {
+      "title": "Book a Clinic Specialist | MyCare",
+      "description": "Book an appointment with the right clinic specialist through MyCare. Leave your details and we will contact you."
+    },
+    "about": {
+      "title": "About MyCare",
+      "description": "MyCare brings home nursing, doctor consultations, nannies, lab tests and pharmacy services together in one app."
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "Helpful articles about health, medical services, care and advice from specialists."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "MyCare support: send us your questions about orders, payments or services."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Short answers to the most common questions about home nurses, injections and IV drips."
+    },
+    "reviews": {
+      "title": "What customers say about the MyCare app",
+      "description": "See what our customers think about MyCare."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Nurses, doctors, nannies, children’s massage, clinics, labs and pharmacies — easy to use through MyCare."
+    },
+    "laboratoryForm": {
+      "title": "Register your laboratory",
+      "description": "Add your laboratory to the MyCare platform and reach new customers."
+    }
+  },
+  "alt": {
+    "download_app": "Download the MyCare app",
+    "call_nurse_home": "Call a nurse to your home",
+    "online_nurse": "Online nurse",
+    "nursing_service": "Nursing service",
+    "call_nanny_home": "Call a nanny to your home",
+    "mycare_app": "MyCare app",
+    "mycare_sos": "MyCare SOS",
+    "online_appointment": "Book an online appointment",
+    "call_specialist": "Call a specialist through MyCare",
+    "nanny_service": "MyCare nanny service"
+  }
+}
