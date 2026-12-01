@@ -6,24 +6,18 @@ import { useEffect, useRef, useState } from 'react'
 import { INTRO_COMPLETE_EVENT } from './constants'
 
 const BRAND = 'MYCARE'
-// How long to wait for the video to start before counting on the poster instead
 const VIDEO_START_TIMEOUT = 1500
-// How long playback may stall before giving up on the video
 const VIDEO_STALL_TIMEOUT = 1200
-// The counter reaches 100% by this time at the latest, even if the video is longer
-const INTRO_DURATION = 2500
-// Hard cap so the intro can never trap the page
+const INTRO_DURATION = 1500
 const MAX_DURATION = 6000
-// Must match the intro-failsafe animation delay below
 const FAILSAFE_DELAY = 7000
 
-// Survives client-side navigation, so the intro only plays on a full page load
 let hasPlayed = false
 
 const Lines = ({ text }: { text: string }) =>
-  text.split('\n').map(line => (
-    <span key={line} className="block overflow-hidden pb-[0.06em]">
-      <span data-intro-line className="block">
+  text.split('\n').map((line) => (
+    <span key={line} className='block overflow-hidden pb-[0.06em]'>
+      <span data-intro-line className='block'>
         {line}
       </span>
     </span>
@@ -31,7 +25,6 @@ const Lines = ({ text }: { text: string }) =>
 
 export const Intro = () => {
   const t = useTranslations('intro')
-  // Sora has no Cyrillic glyphs
   const isCyrillic = useLocale() === 'ru'
   const [done, setDone] = useState(hasPlayed)
   const rootRef = useRef<HTMLDivElement>(null)
@@ -49,11 +42,8 @@ export const Intro = () => {
     let disposed = false
     const html = document.documentElement
 
-    // JS arrived after the CSS failsafe already hid the intro: just stop the video download
     if (performance.now() > FAILSAFE_DELAY) {
       hasPlayed = true
-      video.querySelectorAll('source').forEach(source => source.remove())
-      video.load()
       window.dispatchEvent(new Event(INTRO_COMPLETE_EVENT))
       return
     }
@@ -69,9 +59,9 @@ export const Intro = () => {
     html.style.overflow = 'hidden'
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const saveData
-      = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData
-        === true
+    const saveData =
+      (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData ===
+      true
 
     const state = { shown: 0, target: 0 }
     let usingPoster = false
@@ -82,6 +72,18 @@ export const Intro = () => {
     let maxTimer = 0
 
     const ctx = gsap.context(() => {}, root)
+
+    const loadVideo = () => {
+      const isMobile = window.matchMedia('(max-width: 767px)').matches
+      const av1Level = isMobile ? '04M' : '08M'
+      const codec = video.canPlayType(`video/mp4; codecs="av01.0.${av1Level}.08"`) ? 'av1' : 'h264'
+
+      video.src = `/videos/intro/intro-${isMobile ? 'mobile' : 'desktop'}.${codec}.mp4`
+    }
+
+    if (!reduceMotion && !saveData) {
+      loadVideo()
+    }
 
     const switchToPoster = () => {
       if (usingPoster || exiting) {
@@ -141,14 +143,13 @@ export const Intro = () => {
       })
     }
 
-    // The counter follows whichever is further along: video playback or the time budget
     const tick = () => {
       if (exiting) {
         return
       }
       const timeProgress = ((performance.now() - startedAt) / INTRO_DURATION) * 100
-      const videoProgress
-        = !usingPoster && video.duration ? (video.currentTime / video.duration) * 100 : 0
+      const videoProgress =
+        !usingPoster && video.duration ? (video.currentTime / video.duration) * 100 : 0
       state.target = Math.min(100, Math.max(state.target, timeProgress, videoProgress))
       state.shown += (state.target - state.shown) * 0.2
       if (state.target >= 100 && state.shown > 99.5) {
@@ -173,11 +174,15 @@ export const Intro = () => {
       state.target = 100
     }
 
+    const play = () => {
+      video.play().catch(() => {
+        video.muted = true
+        video.play().catch(switchToPoster)
+      })
+    }
+
     const startVideo = () => {
       if (reduceMotion || saveData) {
-        // Stop the download the preload attribute may have started
-        video.querySelectorAll('source').forEach(source => source.remove())
-        video.load()
         switchToPoster()
         return
       }
@@ -185,7 +190,7 @@ export const Intro = () => {
       video.addEventListener('waiting', onWaiting)
       video.addEventListener('ended', onEnded)
       startTimer = window.setTimeout(switchToPoster, VIDEO_START_TIMEOUT)
-      video.play().catch(switchToPoster)
+      play()
     }
 
     const enter = () => {
@@ -216,7 +221,6 @@ export const Intro = () => {
 
     maxTimer = window.setTimeout(exit, MAX_DURATION)
 
-    // Wait for fonts so the text doesn't reflow mid-animation
     document.fonts.ready.then(() => {
       if (!disposed) {
         enter()
@@ -246,7 +250,7 @@ export const Intro = () => {
       ref={rootRef}
       data-intro-root
       aria-hidden
-      className="fixed inset-0 z-[1000] overflow-hidden bg-[#E4E4E4] select-none"
+      className='fixed inset-0 z-[1000] overflow-hidden bg-[#E4E4E4] select-none'
       style={{
         clipPath: 'inset(0% 0% 0% 0%)',
         animation: `intro-failsafe 0s linear ${FAILSAFE_DELAY}ms forwards`,
@@ -256,53 +260,37 @@ export const Intro = () => {
         <style>{'[data-intro-root]{display:none}'}</style>
       </noscript>
 
-      <div data-intro-media className="absolute inset-0">
+      <div data-intro-media className='absolute inset-0'>
         <picture>
-          <source media="(max-width: 767px)" srcSet="/videos/intro/intro-mobile-poster.webp" />
+          <source media='(max-width: 767px)' srcSet='/videos/intro/intro-mobile-poster.webp' />
           <img
-            src="/videos/intro/intro-desktop-poster.webp"
-            alt=""
-            fetchPriority="high"
-            className="absolute inset-0 size-full object-cover"
+            src='/videos/intro/intro-desktop-poster.webp'
+            alt=''
+            fetchPriority='high'
+            className='absolute inset-0 size-full object-cover'
           />
         </picture>
         <video
           ref={videoRef}
           playsInline
-          preload="auto"
+          preload='auto'
           disablePictureInPicture
           disableRemotePlayback
           tabIndex={-1}
-          className="invisible absolute inset-0 size-full object-cover opacity-0"
-        >
-          <source
-            media="(max-width: 767px)"
-            src="/videos/intro/intro-mobile.av1.mp4"
-            type="video/mp4; codecs=av01.0.04M.08"
-          />
-          <source
-            media="(max-width: 767px)"
-            src="/videos/intro/intro-mobile.h264.mp4"
-            type="video/mp4"
-          />
-          <source
-            src="/videos/intro/intro-desktop.av1.mp4"
-            type="video/mp4; codecs=av01.0.08M.08"
-          />
-          <source src="/videos/intro/intro-desktop.h264.mp4" type="video/mp4" />
-        </video>
+          className='invisible absolute inset-0 size-full object-cover opacity-0'
+        />
       </div>
 
       <div
         data-intro-grid
         data-intro-reveal
-        className="pointer-events-none absolute inset-y-0 right-4 left-4 hidden opacity-0 md:block"
+        className='pointer-events-none absolute inset-y-0 right-4 left-4 hidden opacity-0 md:block'
       >
-        <span className="absolute inset-y-0 left-0 w-px bg-white/70" />
-        <span className="absolute inset-y-0 left-1/4 w-px bg-white/70" />
-        <span className="absolute inset-y-0 left-1/2 w-px bg-white/70" />
-        <span className="absolute inset-y-0 left-3/4 w-px bg-white/70" />
-        <span className="absolute inset-y-0 right-0 w-px bg-white/70" />
+        <span className='absolute inset-y-0 left-0 w-px bg-white/70' />
+        <span className='absolute inset-y-0 left-1/4 w-px bg-white/70' />
+        <span className='absolute inset-y-0 left-1/2 w-px bg-white/70' />
+        <span className='absolute inset-y-0 left-3/4 w-px bg-white/70' />
+        <span className='absolute inset-y-0 right-0 w-px bg-white/70' />
       </div>
 
       <p
@@ -317,7 +305,7 @@ export const Intro = () => {
       >
         {BRAND.split('').map((char, index) => (
           // eslint-disable-next-line react/no-array-index-key -- letters repeat, position is the identity
-          <span key={index} data-intro-char className="inline-block">
+          <span key={index} data-intro-char className='inline-block'>
             {char}
           </span>
         ))}
@@ -332,25 +320,25 @@ export const Intro = () => {
       >
         <p
           data-intro-reveal
-          className="absolute top-[10.5svh] left-[8%] text-[#02857A] opacity-0 md:hidden"
+          className='absolute top-[10.5svh] left-[8%] text-[#02857A] opacity-0 md:hidden'
         >
           <Lines text={t('mobileService')} />
         </p>
         <p
           data-intro-reveal
-          className="absolute top-[10.5svh] left-[54%] text-[#5E5E5E] opacity-0 md:hidden"
+          className='absolute top-[10.5svh] left-[54%] text-[#5E5E5E] opacity-0 md:hidden'
         >
           <Lines text={t('mobileTrust')} />
         </p>
         <p
           data-intro-reveal
-          className="absolute top-[11%] left-[13.2%] hidden text-[#02857A] opacity-0 md:block"
+          className='absolute top-[11%] left-[13.2%] hidden text-[#02857A] opacity-0 md:block'
         >
           <Lines text={t('health')} />
         </p>
         <p
           data-intro-reveal
-          className="absolute top-[24.7%] right-[4%] hidden text-[#5E5E5E] opacity-0 md:block"
+          className='absolute top-[24.7%] right-[4%] hidden text-[#5E5E5E] opacity-0 md:block'
         >
           <Lines text={t('responsibility')} />
         </p>
@@ -358,15 +346,15 @@ export const Intro = () => {
 
       <div
         data-intro-reveal
-        className="absolute inset-x-0 bottom-[4.5%] text-[clamp(10px,0.76vw,14px)] text-[#2B2B2B] uppercase opacity-0"
+        className='absolute inset-x-0 bottom-[4.5%] text-[clamp(10px,0.76vw,14px)] text-[#2B2B2B] uppercase opacity-0'
       >
-        <span data-intro-label className="absolute bottom-0 left-[calc(1.4%+16px)] hidden md:block">
+        <span data-intro-label className='absolute bottom-0 left-[calc(1.4%+16px)] hidden md:block'>
           {t('label')}
         </span>
-        <span data-intro-label className="absolute bottom-0 left-[32%] hidden md:block">
+        <span data-intro-label className='absolute bottom-0 left-[32%] hidden md:block'>
           {t('edition')}
         </span>
-        <span data-intro-label className="absolute bottom-0 left-[64.5%] hidden md:block">
+        <span data-intro-label className='absolute bottom-0 left-[64.5%] hidden md:block'>
           {t('tagline')}
         </span>
       </div>

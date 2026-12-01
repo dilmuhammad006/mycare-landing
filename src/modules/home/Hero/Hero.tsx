@@ -14,16 +14,16 @@ gsap.registerPlugin(ScrollTrigger)
 
 const BRAND = 'MyCare'
 const LEAD_LINES = ['lead1', 'lead2', 'lead3', 'lead4', 'lead5'] as const
-// The design sets the lead copy ragged against the right edge
 const LEAD_INDENT = ['0', '0.9em', '1.2em', '2.5em', '0']
+const UNMUTE_EVENTS = ['pointerup', 'keydown'] as const
 
 const Asterisk = ({ className }: { className?: string }) => (
-  <svg viewBox="0 0 100 100" aria-hidden className={className}>
-    <g stroke="currentColor" strokeWidth="9" strokeLinecap="butt">
-      <line x1="50" y1="0" x2="50" y2="100" />
-      <line x1="0" y1="50" x2="100" y2="50" />
-      <line x1="14.6" y1="14.6" x2="85.4" y2="85.4" />
-      <line x1="85.4" y1="14.6" x2="14.6" y2="85.4" />
+  <svg viewBox='0 0 100 100' aria-hidden className={className}>
+    <g stroke='currentColor' strokeWidth='9' strokeLinecap='butt'>
+      <line x1='50' y1='0' x2='50' y2='100' />
+      <line x1='0' y1='50' x2='100' y2='50' />
+      <line x1='14.6' y1='14.6' x2='85.4' y2='85.4' />
+      <line x1='85.4' y1='14.6' x2='14.6' y2='85.4' />
     </g>
   </svg>
 )
@@ -39,8 +39,8 @@ const StoreButton = ({
 }) => (
   <a
     href={href}
-    target="_blank"
-    rel="noopener noreferrer"
+    target='_blank'
+    rel='noopener noreferrer'
     className={`
       ${plusJakarta.className}
       text-primary flex h-[clamp(44px,3.56vw,58px)] w-[clamp(150px,11.99vw,200px)] items-center justify-center gap-2
@@ -60,7 +60,6 @@ export const Hero = () => {
   const sectionRef = useRef<HTMLElement>(null)
   const videoRef = useRef<HTMLVideoElement>(null)
 
-  // Layout effect: hide the animated parts before the first client paint (no flash on client navigation)
   useLayoutEffect(() => {
     const section = sectionRef.current
     const video = videoRef.current
@@ -70,9 +69,9 @@ export const Hero = () => {
     }
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    const saveData
-      = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData
-        === true
+    const saveData =
+      (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData ===
+      true
 
     const cleanups: Array<() => void> = []
 
@@ -109,7 +108,6 @@ export const Hero = () => {
           repeat: -1,
         })
 
-        // Gentle parallax while scrolling out of the hero
         gsap
           .timeline({
             scrollTrigger: { trigger: section, start: 'top top', end: 'bottom top', scrub: true },
@@ -119,64 +117,78 @@ export const Hero = () => {
       })
     }
 
-    // Keep the video paused while the hero is off screen
     let isVisible = true
-    let hasPlayed = false
+    let introDone = false
+
+    const loadVideo = () => {
+      if (video.getAttribute('src')) {
+        return
+      }
+
+      video.preload = 'auto'
+      video.src = '/videos/hero/hero-desktop-main.mp4'
+    }
+
+    const play = () => {
+      video.play().catch(() => {
+        video.muted = true
+        video.play().catch(() => {})
+      })
+    }
+
+    const syncPlayback = () => {
+      if (reduceMotion || saveData || !introDone || video.ended) {
+        return
+      }
+
+      if (isVisible) {
+        loadVideo()
+        play()
+      } else {
+        video.pause()
+      }
+    }
 
     const observer = new IntersectionObserver(([entry]) => {
       isVisible = entry.isIntersecting
-
-      if (!isVisible && !hasPlayed) {
-        video.pause()
-      }
+      syncPlayback()
     })
 
     observer.observe(section)
 
-    // the overlay, so the poster is already covered by the time the intro lifts
+    const unmute = () => {
+      video.muted = false
+    }
+
+    UNMUTE_EVENTS.forEach((type) => window.addEventListener(type, unmute, { once: true }))
+
     const showVideo = () => ctx.add(() => gsap.to(video, { autoAlpha: 1, duration: 0.3 }))
 
     video.addEventListener('loadeddata', showVideo)
     video.addEventListener('playing', showVideo)
 
-    // While the intro plays: buffer the video and show its first frame, but don't play it yet
     const preloadVideo = () => {
-      if (reduceMotion || saveData || video.dataset.started) {
+      if (reduceMotion || saveData) {
         return
       }
 
-      video.preload = 'auto'
-      video.load()
-    }
-
-    // After the intro is gone: start playback only once
-    const startVideo = () => {
-      if (reduceMotion || saveData || hasPlayed) {
-        return
-      }
-
-      if (isVisible) {
-        hasPlayed = true
-        video.dataset.started = 'true'
-
-        video.play().catch(() => {
-          hasPlayed = false
-        })
-      }
+      loadVideo()
     }
 
     cleanups.push(whenIntroVideoReady(preloadVideo))
 
     cleanups.push(
       whenIntroDone(() => {
-        startVideo()
+        introDone = true
+        syncPlayback()
         enter()
       }),
     )
 
     return () => {
-      cleanups.forEach(cleanup => cleanup())
+      cleanups.forEach((cleanup) => cleanup())
       observer.disconnect()
+      UNMUTE_EVENTS.forEach((type) => window.removeEventListener(type, unmute))
       video.removeEventListener('loadeddata', showVideo)
       video.removeEventListener('playing', showVideo)
       ctx.revert()
@@ -186,10 +198,9 @@ export const Hero = () => {
   return (
     <section
       ref={sectionRef}
-      id="home"
-      className="relative -mt-16 h-svh min-h-[640px] overflow-hidden bg-[#DDDCE3] md:-mt-24 lg:max-h-[1100px]"
+      id='home'
+      className='relative -mt-16 h-svh min-h-[640px] overflow-hidden bg-[#DDDCE3] md:-mt-24 lg:max-h-[1100px]'
     >
-      {/* Mobile: portrait video starts below the copy and fades into the background; md+: full-bleed cover */}
       <div
         data-hero-media
         className={`
@@ -199,38 +210,30 @@ export const Hero = () => {
         `}
       >
         <picture>
-          <source media="(max-width: 767px)" srcSet="/videos/hero/hero-mobile-poster.webp" />
+          <source media='(max-width: 767px)' srcSet='/videos/hero/hero-mobile-poster.webp' />
           <img
-            src="/videos/hero/hero-desktop-poster.webp"
-            alt=""
-            fetchPriority="high"
-            className="absolute inset-0 size-full object-cover object-top"
+            src='/videos/hero/hero-desktop-poster.webp'
+            alt=''
+            fetchPriority='high'
+            className='absolute inset-0 size-full object-cover object-top'
           />
         </picture>
 
         <video
           ref={videoRef}
           playsInline
-          preload="none"
+          preload='none'
           disablePictureInPicture
           disableRemotePlayback
           tabIndex={-1}
           aria-hidden
-          className="invisible absolute inset-0 size-full object-cover object-top opacity-0"
-        >
-          <source
-            media="(max-width: 767px)"
-            src="/videos/hero/hero-desktop-main.mp4"
-            type="video/mp4; codecs=av01.0.04M.08"
-          />
-          <source src="/videos/hero/hero-desktop-main.mp4" type="video/mp4; codecs=av01.0.08M.08" />
-        </video>
+          className='invisible absolute inset-0 size-full object-cover object-top opacity-0'
+        />
       </div>
 
-      {/* Below lg the big white wordmark sits on the robot's white suit and needs contrast */}
-      <div className="absolute inset-x-0 bottom-0 h-[45%] bg-linear-to-t from-[#1E2A2C]/60 to-transparent lg:hidden" />
+      <div className='absolute inset-x-0 bottom-0 h-[45%] bg-linear-to-t from-[#1E2A2C]/60 to-transparent lg:hidden' />
 
-      <div data-hero-content className="absolute inset-0">
+      <div data-hero-content className='absolute inset-0'>
         <div
           className={`
             absolute top-[calc(80px+3svh)] right-[12%] left-5 flex flex-col items-end gap-6 text-[#242424]
@@ -240,9 +243,9 @@ export const Hero = () => {
         >
           <img
             data-hero-fade
-            src="/images/small-logo-primary.svg"
-            alt=""
-            className="h-12 w-auto lg:h-[clamp(40px,3.5vw,58px)]"
+            src='/images/small-logo-primary.svg'
+            alt=''
+            className='h-12 w-auto lg:h-[clamp(40px,3.5vw,58px)]'
           />
 
           <p
@@ -252,15 +255,15 @@ export const Hero = () => {
             `}
           >
             {LEAD_LINES.map((key, index) => (
-              <span key={key} className="block overflow-hidden">
+              <span key={key} className='block overflow-hidden'>
                 <span
                   data-hero-line
-                  className="mr-(--indent) block"
+                  className='mr-(--indent) block'
                   style={{ '--indent': LEAD_INDENT[index] } as React.CSSProperties}
                 >
                   {t.rich(key, {
-                    b: chunks => <b className="font-bold">{chunks}</b>,
-                    i: chunks => <i>{chunks}</i>,
+                    b: (chunks) => <b className='font-bold'>{chunks}</b>,
+                    i: (chunks) => <i>{chunks}</i>,
                   })}
                 </span>
               </span>
@@ -268,7 +271,6 @@ export const Hero = () => {
           </p>
         </div>
 
-        {/* Wrapper carries the font size so the asterisk can sit on the "e" in em units at any width */}
         <div
           className={`
             font-sora absolute bottom-[calc(4svh+80px)] left-4 -mb-[0.12em] text-[25vw]
@@ -277,11 +279,11 @@ export const Hero = () => {
         >
           <h1
             aria-label={BRAND}
-            className="flex overflow-hidden pb-[0.12em] leading-none font-normal tracking-[-0.06em] text-white"
+            className='flex overflow-hidden pb-[0.12em] leading-none font-normal tracking-[-0.06em] text-white'
           >
             {BRAND.split('').map((char, index) => (
               // eslint-disable-next-line react/no-array-index-key -- letters repeat, position is the identity
-              <span key={index} data-hero-char aria-hidden className="inline-block">
+              <span key={index} data-hero-char aria-hidden className='inline-block'>
                 {char}
               </span>
             ))}
@@ -289,15 +291,14 @@ export const Hero = () => {
 
           <div
             data-hero-asterisk
-            className="absolute top-[-0.189em] left-[calc(100%-0.24em)] size-[0.429em] text-[#B23A40]/85"
+            className='absolute top-[-0.189em] left-[calc(100%-0.24em)] size-[0.429em] text-[#B23A40]/85'
           >
             <div data-hero-asterisk-spin>
-              <Asterisk className="block size-full" />
+              <Asterisk className='block size-full' />
             </div>
           </div>
         </div>
 
-        {/* Desktop: glass card with QR + store links */}
         <div
           data-hero-fade
           className={`
@@ -307,34 +308,33 @@ export const Hero = () => {
             lg:flex
           `}
         >
-          <img src="/images/app-qr.svg" alt={t('qrAlt')} className="aspect-square min-w-0 flex-1" />
+          <img src='/images/app-qr.svg' alt={t('qrAlt')} className='aspect-square min-w-0 flex-1' />
 
-          <div className="flex flex-col gap-[clamp(10px,0.97vw,16px)]">
+          <div className='flex flex-col gap-[clamp(10px,0.97vw,16px)]'>
             <StoreButton
               href={APP_STORE_URL}
-              icon={<AppleIcon className="h-[1.2em] w-auto" />}
+              icon={<AppleIcon className='h-[1.2em] w-auto' />}
               label={t('appStore')}
             />
 
             <StoreButton
               href={GOOGLE_PLAY_URL}
-              icon={<GooglePlayIcon className="h-[1.1em] w-auto" />}
+              icon={<GooglePlayIcon className='h-[1.1em] w-auto' />}
               label={t('googlePlay')}
             />
           </div>
         </div>
 
-        {/* Mobile: one smart link that picks the right store */}
         <a
           data-hero-fade
-          href="/app"
+          href='/app'
           className={`
             absolute bottom-[calc(4svh+env(safe-area-inset-bottom))] left-5 flex h-14 items-center gap-3 rounded-full
             bg-white py-1.5 pr-6 pl-1.5 text-[16px] font-medium text-[#0F0F0F]
             lg:hidden
           `}
         >
-          <span className="bg-primary flex size-11 items-center justify-center rounded-full">
+          <span className='bg-primary flex size-11 items-center justify-center rounded-full'>
             <ArrowRight size={18} strokeWidth={2.25} />
           </span>
           {tNav('download')}
